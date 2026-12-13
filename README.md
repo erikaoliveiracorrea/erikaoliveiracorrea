@@ -9,7 +9,7 @@
  habilidade é uma oportunidade de ampliar horizontes e contribuir de forma mais significativa no mundo da tecnologia 🙂.
 
  Visite:<br>
- [Portfolio](http://portfolio-erika-azure.vercel.app) <br>
+ [Portfolio](https://portfolio-erika-oliveira.vercel.app/) <br>
  [Linkedin](https://www.linkedin.com/in/erika-oliveira-11302432a/)
  
 
